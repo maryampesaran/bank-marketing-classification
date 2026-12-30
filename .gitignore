@@ -9,3 +9,8 @@
 
 # Python cache
 __pycache__/
+
+# files the notebook writes next to itself (final results live in reports/)
+notebooks/*.csv
+notebooks/*.png
+notebooks/catboost_info/

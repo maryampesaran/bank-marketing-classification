@@ -46,6 +46,13 @@ probability of subscribing lets the marketing team focus on the most promising o
 | Random Forest | 0.23 | 0.445 | 0.786 | 0.426 |
 | Logistic Regression | 0.18 | 0.396 | 0.756 | 0.374 |
 
+
+
+![Model comparison](reports/figures/model_comparison.png)
+
+![ROC and PR curves](reports/figures/roc_pr_top3.png)
+
+
 **Champion:** CatBoost — best F1 and ROC-AUC.
 **Challenger:** LightGBM — best PR-AUC, almost the same performance.
 
@@ -58,6 +65,9 @@ probability of subscribing lets the marketing team focus on the most promising o
   0.42 on test; tuning reduced the gap to about 0.04.
 - **SMOTE must stay inside cross-validation.** Applying it before CV made the CV score look much better
   (0.78) than the real test score (0.36).
+
+![Top 15 features](reports/figures/feature_importance.png)
+
 
 ## Business Recommendation
 
