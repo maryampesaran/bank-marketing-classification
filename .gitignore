@@ -1,0 +1,11 @@
+# model & pipeline artifacts (re-created when the notebook runs)
+*.pkl
+
+# Jupyter
+.ipynb_checkpoints/
+
+# macOS
+.DS_Store
+
+# Python cache
+__pycache__/
