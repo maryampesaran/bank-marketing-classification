@@ -1,0 +1,11 @@
+numpy==2.3.5
+pandas==2.3.3
+matplotlib==3.11.1
+seaborn==0.13.2
+scikit-learn==1.9.0
+xgboost==3.4.1
+lightgbm==4.7.0
+catboost==1.2.10
+imbalanced-learn==0.14.2
+scikit-optimize==0.10.2
+jupyter
